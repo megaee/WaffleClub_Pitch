@@ -267,7 +267,7 @@
 
   function itemThumb(i) {
     if (i.type === 'gift') return u('assets/img/gifts.jpg');
-    if (i.type === 'party') return u('assets/img/strawberry-sunday.jpg');
+    if (i.type === 'party') return u('assets/img/party-box.jpg');
     return u('assets/img/berry-crush.jpg');
   }
 
